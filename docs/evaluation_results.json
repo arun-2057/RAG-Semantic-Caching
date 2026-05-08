@@ -1,0 +1,66 @@
+[
+  {
+    "question": "Who is Sherlock Holmes' partner?",
+    "answer": "The context provided does not contain enough information to answer the question. The provided context only mentions Sherlock Holmes' lounging about his sitting-room, reading the agony column of The Times, smoking his pipe, and smoking his before-breakfast pipe. There is no mention of his partner or any other details about his personal life or relationships.",
+    "ground_truth": "Dr. John Watson is Sherlock Holmes' partner and roommate.",
+    "latency": 35.25882124900818,
+    "cache_hit": false,
+    "bleu_score": 0.0909090909090909
+  },
+  {
+    "question": "Where does Sherlock Holmes live?",
+    "answer": "Sherlock Holmes lives in Baker Street, London, in a small, cramped apartment that he shares with his assistant, Dr. John Watson.",
+    "ground_truth": "Sherlock Holmes lives at 221B Baker Street in London.",
+    "latency": 20.937618017196655,
+    "cache_hit": false,
+    "bleu_score": 0.23809523809523808
+  },
+  {
+    "question": "What is the title of the first Sherlock Holmes story?",
+    "answer": "The title of the first Sherlock Holmes story is \"A Scandal in Bohemia\".",
+    "ground_truth": "The first Sherlock Holmes story is 'A Study in Scarlet'.",
+    "latency": 16.121160745620728,
+    "cache_hit": false,
+    "bleu_score": 0.5384615384615384
+  },
+  {
+    "question": "Who is Irene Adler?",
+    "answer": "Yes, the context provided in the given text does not include enough information to answer the question \"Who is Irene Adler?\" Therefore, the answer to this question is \"I don't have enough information to answer that question.\"",
+    "ground_truth": "Irene Adler is an opera singer and adventuress who outsmarts Holmes in 'A Scandal in Bohemia'. Holmes refers to her as 'the woman'.",
+    "latency": 23.35322070121765,
+    "cache_hit": false,
+    "bleu_score": 0.10810810810810814
+  },
+  {
+    "question": "What is Sherlock Holmes' profession?",
+    "answer": "Sherlock Holmes' profession is a detective and consulting detective.",
+    "ground_truth": "Sherlock Holmes is a consulting detective.",
+    "latency": 18.038423776626587,
+    "cache_hit": false,
+    "bleu_score": 0.5555555555555556
+  },
+  {
+    "question": "Who is Mrs. Hudson?",
+    "answer": "Answer: Mrs. Hudson is a character in the story \"Good-morning, madam\" by Sir Arthur Conan Doyle. She is a woman who is shivering and has a restless frightened expression. She is described as having a grey hair and a pitiable state of agitation.",
+    "ground_truth": "Mrs. Hudson is the landlady of 221B Baker Street.",
+    "latency": 31.85278010368347,
+    "cache_hit": false,
+    "bleu_score": 0.11627906976744189
+  },
+  {
+    "question": "What is the name of Sherlock Holmes' brother?",
+    "answer": "Sherlock Holmes replied with: \"I don't have enough information to answer that question.\"",
+    "ground_truth": "Sherlock Holmes' brother is Mycroft Holmes, who works for the British government.",
+    "latency": 16.851670742034912,
+    "cache_hit": false,
+    "bleu_score": 0.07692307692307693
+  },
+  {
+    "question": "What instrument does Sherlock Holmes play?",
+    "answer": "Sherlock Holmes does not play an instrument.",
+    "ground_truth": "Sherlock Holmes plays the violin.",
+    "latency": 14.821300983428955,
+    "cache_hit": false,
+    "bleu_score": 0.2857142857142857
+  }
+]
